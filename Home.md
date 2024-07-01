@@ -1,7 +1,7 @@
 
 **Installation**
 
-conda create -y -n ec-tracking-analysis python=3.11 \
+conda create -y -n retina-VACS python=3.11 \
 conda activate retina-VACS \
 pip install -r requirements.txt
 
